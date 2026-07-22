@@ -50,7 +50,7 @@ const categories = [
     if (editIndex === null) {
 
       await axios.post(
-        "http://localhost:5000/resources",
+        "https://linkvault-m1b2.onrender.com/resources",
         newResource
       );
 
