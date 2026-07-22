@@ -27,13 +27,13 @@ A full-stack MERN application to organize and manage learning resources like You
 
 ### ➕ Add Resource
 
-![Add](screenshots/add-new-resource.png)
+![Add](screenshots/add_new_resource.png)
 
 ---
 
 ### 🔍 Search & Filter
 
-![Search](screenshots/search-filter.png)
+![Search](screenshots/search_filter.png)
 
 ---
 
