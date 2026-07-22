@@ -57,7 +57,7 @@ const categories = [
     } else {
 
       await axios.put(
-        `http://localhost:5000/resources/${resources[editIndex]._id}`,
+        `https://linkvault-m1b2.onrender.com/resources/${resources[editIndex]._id}`,
         newResource
       );
 
@@ -83,7 +83,7 @@ const categories = [
   try {
 
     await axios.delete(
-      `http://localhost:5000/resources/${resources[indexToDelete]._id}`
+      `https://linkvault-m1b2.onrender.com/resources/${resources[indexToDelete]._id}`
     );
 
     fetchResources();
@@ -110,7 +110,7 @@ const categories = [
 
 const fetchResources = async () => {
     try {
-        const response = await axios.get("http://localhost:5000/resources");
+        const response = await axios.get("https://linkvault-m1b2.onrender.com/resources");
         setResources(response.data);
     } catch (error) {
         console.error(error);
