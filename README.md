@@ -1,19 +1,32 @@
 # 📚 LinkVault
 
-A full-stack MERN application to organize and manage learning resources like YouTube videos, documentation, articles, notes, and websites in one place.
+A full-stack MERN application for organizing and managing learning resources such as YouTube videos, documentation, articles, notes, and websites in one place.
 
 ---
 
-## 🚀 Features
+## 🌐 Live Demo
 
-- ✅ Add Resources
-- ✅ Update Resources
-- ✅ Delete Resources
-- ✅ Search Resources
-- ✅ Filter by Category
-- ✅ Responsive UI
-- ✅ MongoDB Atlas Integration
-- ✅ RESTful API
+### 🚀 Frontend
+**https://linkvault-liart-nine.vercel.app**
+
+### ⚙️ Backend API
+**https://linkvault-m1b2.onrender.com**
+
+### 💻 GitHub Repository
+**https://github.com/visvarubasri3011/LinkVault**
+
+---
+
+## ✨ Features
+
+- 📚 Add learning resources
+- ✏️ Edit existing resources
+- 🗑️ Delete resources
+- 🔍 Search resources instantly
+- 📂 Filter by category
+- ☁️ MongoDB Atlas integration
+- ⚡ RESTful API using Express.js
+- 📱 Responsive user interface
 
 ---
 
@@ -27,35 +40,43 @@ A full-stack MERN application to organize and manage learning resources like You
 
 ### ➕ Add Resource
 
-![Add](screenshots/add_new_resource.png)
+![Add Resource](screenshots/add_new_resource.png)
 
 ---
 
 ### 🔍 Search & Filter
 
-![Search](screenshots/search_filter.png)
+![Search Filter](screenshots/search_filter.png)
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
-- React
+
+- React.js
 - Vite
 - Tailwind CSS
 - Axios
 
 ### Backend
+
 - Node.js
 - Express.js
 
 ### Database
+
 - MongoDB Atlas
 - Mongoose
 
+### Deployment
+
+- Vercel
+- Render
+
 ---
 
-## 📂 Project Structure
+## 📂 Folder Structure
 
 ```
 LinkVault
@@ -73,7 +94,7 @@ LinkVault
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/visvarubasri3011/LinkVault.git
 ```
 
 ### Backend
@@ -94,16 +115,22 @@ npm run dev
 
 ---
 
-## 🔮 Future Enhancements
+## 🔮 Future Improvements
 
 - User Authentication
 - Favorites
 - Dark Mode
 - Resource Images
-- File Upload
+- File Upload Support
 
 ---
 
 ## 👩‍💻 Author
 
 **Visvarubasri P**
+
+Electronics and Communication Engineering  
+College of Engineering, Guindy (Anna University)
+
+GitHub:
+https://github.com/visvarubasri3011
